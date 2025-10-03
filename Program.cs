@@ -9,8 +9,7 @@ class Program
         bool running = true;
 
         Console.WriteLine("Welcome to Simple Contact Book!");
-        Console.WriteLine("This app will help you keep track of your contacts!");
-        Console.WriteLine("Please read carefully!");
+        Console.WriteLine("This app will help you keep track of your contacts");
 
         while (running)
         {
