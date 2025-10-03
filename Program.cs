@@ -10,6 +10,7 @@ class Program
 
         Console.WriteLine("Welcome to Simple Contact Book!");
         Console.WriteLine("This app will help you keep track of your contacts");
+        Console.WriteLine("Please read carefully");
 
         while (running)
         {
