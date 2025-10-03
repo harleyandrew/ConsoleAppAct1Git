@@ -9,8 +9,8 @@ class Program
         bool running = true;
 
         Console.WriteLine("Welcome to Simple Contact Book!");
-        Console.WriteLine("This app will help you keep track of your contacts");
-        Console.WriteLine("Please read carefully");
+        Console.WriteLine("This app will help you keep track of your contacts!");
+        Console.WriteLine("Please read carefully!");
 
         while (running)
         {
@@ -82,6 +82,7 @@ class Program
 
                 case "4":
                     Console.WriteLine("\nThank you for using Contact Book!");
+                    Console.WriteLine("\nHope you enjoy! God Bless!");
                     running = false;
                     break;
 
