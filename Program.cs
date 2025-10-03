@@ -82,7 +82,7 @@ class Program
 
                 case "4":
                     Console.WriteLine("\nThank you for using Contact Book!");
-                    Console.WriteLine("\nHope you enjoy! God Bless!");
+                    Console.WriteLine("\nHope you Enjoy! God Bless You!");
                     running = false;
                     break;
 
